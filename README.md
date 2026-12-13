@@ -4,6 +4,19 @@ Kafka-native human-in-the-loop case management for K9-AIF applications:
 Project → Application → Queue (a Kafka topic) → Task. Applications publish a
 task to their queue's topic and wait for the decision on the reply topic.
 
+## Release status (1.7.0)
+
+1.7.0 is the first stable release; earlier releases (1.0 to 1.6) were labelled Beta. Stable means:
+
+- **The task contract is frozen.** `k9x.hil.task/v1` (`contract/k9x.hil.task.v1.schema.json`) stays exactly as
+  released in 1.6.0 on every 1.x release; `tests/test_contract_frozen.py` fails on any change to its meaning. A
+  change that would break producers ships as a new contract (`k9x.hil.task/v2`) alongside v1, never as an edit.
+- **Legacy producers keep working.** A message without `contract` is still converted and accepted.
+- **Replies keep their shape.** On 1.x the decision message on the reply topic will change only by adding fields.
+- **Breaking changes need a major version** (2.0); new features come in minor versions, fixes in patches.
+
+No behaviour changed from 1.6.0 to 1.7.0: the release removes the Beta label and adds the contract freeze test.
+
 ## Two instances, one image
 
 `HIL_PROFILE` decides what an instance is (`backend/profile.py`). They

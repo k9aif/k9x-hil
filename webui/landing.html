@@ -28,7 +28,6 @@
   header.top .wrap { display: flex; align-items: center; gap: 14px; padding-block: 12px; flex-wrap: wrap; }
   .logo { font-weight: 800; letter-spacing: -.3px; font-size: 18px; color: var(--text); text-decoration: none; }
   .logo span { color: var(--hil); }
-  .beta { font: 700 10.5px var(--mono); color: var(--hil); border: 1px solid var(--hil); border-radius: 4px; padding: 2px 6px; }
   header.top nav { margin-left: auto; display: flex; gap: 16px; font-size: 13px; align-items: center; flex-wrap: wrap; }
   header.top nav a { color: var(--muted); text-decoration: none; }
   header.top nav a:hover { color: var(--text); }
@@ -148,7 +147,6 @@
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/"><span>K9X</span> HIL</a>
-    <span class="beta">BETA</span>
     <nav>
       <a href="#what">What it does</a>
       <a href="#how">How it works</a>
@@ -292,7 +290,7 @@ bash ubuntu_instance/build-run.sh all acme  <span class="c"># build the image an
       <ul>
         <li>This is an open public demonstration. The tasks are <b>live</b>: they are sent by the running K9X demonstrations, such as DAS review gates and Continuum promotion reviews, whose documents are synthetic. The demo login is shared; do not enter real or personal information.</li>
         <li>The demo user is a manager and can act on these tasks. Decisions are real for the demonstrations: approving a DAS review gate here moves that DAS job to its next stage, exactly as a reviewer's approval would.</li>
-        <li>K9X HIL is in <b>Beta</b>: the case-management model and the Kafka round trip are built; integrations such as ticketing are optional and not configured here.</li>
+        <li>K9X HIL 1.7.0 is the first stable release: the task contract <code>k9x.hil.task/v1</code> is fixed, and a change that would break producers comes only as a new contract version. Integrations such as ticketing are optional and not configured here.</li>
       </ul>
     </div>
   </section>
