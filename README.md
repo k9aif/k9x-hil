@@ -17,6 +17,8 @@ task to their queue's topic and wait for the decision on the reply topic.
 
 No behaviour changed from 1.6.0 to 1.7.0: the release removes the Beta label and adds the contract freeze test.
 
+1.7.1 adds `CITATION.cff` (how to cite K9X HIL; Zenodo reads it for the release record). No behaviour change.
+
 ## Two instances, one image
 
 `HIL_PROFILE` decides what an instance is (`backend/profile.py`). They

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use K9X HIL, please cite it as below."
+title: "K9X HIL: Kafka-native human-in-the-loop case management for agentic AI"
+type: software
+authors:
+  - family-names: Natarajan
+    given-names: Ravi
+    email: ravinatarajan@k9x.ai
+license: Apache-2.0
+repository-code: "https://github.com/k9aif/k9x-hil"
+url: "https://hil.k9x.ai"
+version: 1.7.1
+date-released: 2026-12-13
+keywords:
+  - human-in-the-loop
+  - agentic-ai
+  - kafka
+  - governance
+  - k9-aif
